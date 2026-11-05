@@ -1,0 +1,44 @@
+Generated with: built-in image_gen tool
+Output: little-city-fictional-product-labels-v1.png
+Purpose: fictional shelf-product front labels for the Little City project.
+
+Final generation prompt:
+Use case: product-mockup.
+Asset type: production-oriented flat product-label texture atlas for a Blender convenience-store scene called Little City.
+Primary request: generate original fictional product labels for the products on the shelves in the supplied gas-station reference, interpreted here in words. The reference is a modest older American gas-station shop with cream tile and cinderblock, weathered red laminate checkout, navy/teal stripes, crowded shelves of multicolored small cartons, cans, bags and bottles. Use that everyday, slightly faded corner-store look.
+
+Create ONE large, crisp landscape raster sheet, ideally 3072 x 2048 pixels, showing EXACTLY 24 separate square FRONT LABEL artworks in a perfectly aligned 6-column by 4-row grid. Every cell has one square label, straight-on, flat, fully readable and fully inside its equal-sized grid cell. Uniform narrow plain warm-white gutters. No overall title, no legend, no captions outside the labels, no external decorations. All lettering belongs to the labels. These are flat printable ink graphics suitable for mapping onto simple 3D packaging, NOT photographs of packages. Absolutely no packaging silhouette, bottle, can, pouch, 3D box, folds, camera perspective, shadow or surrounding shop.
+
+Make each label a thoughtfully art-directed small complete design with its own prominent brand wordmark, clear product descriptor, modest matching illustrated ingredients or simple custom emblem, two or three harmonious ink colors, and subtle aged ink/paper texture. Text must be carefully spelled and very legible. Labels may contain only the exact brand and product descriptor listed below; avoid illegible tiny filler copy. Vary original typography between block sans, sturdy slab and friendly serif while keeping this visually coherent 1990s–2000s neighborhood gas-station range. All designs must be newly invented, no copied real company logos, no familiar branded package layouts, no licensed mascots, no copyright or trademark symbols. New fictional brand names are supplied as creative content, not verified trademarks. Retain bold contrast and clarity despite restrained wear.
+
+Exact label order, left to right within each row:
+Row 1:
+1. "MILEMUNCH" / "SALTED CHIPS" — ochre and deep ink-blue, a small hand-drawn potato and chips.
+2. "TWISTY TIN" / "PRETZELS" — cream, terracotta and brown, pretzel illustration.
+3. "CRUMB CABIN" / "BUTTER COOKIES" — muted teal and cream, cookie illustration.
+4. "NIBBLET" / "CHEESE PUFFS" — pumpkin orange and navy, small cheese wedge and puffs.
+5. "PEBBLE POP" / "CARAMEL CORN" — burgundy and pale gold, popcorn.
+6. "TRAIL TALLY" / "ROASTED PEANUTS" — olive, cream and brown, shelled peanuts.
+Row 2:
+7. "LANTERN OATS" / "HONEY CEREAL" — warm cream and amber, illustrated oat stalks.
+8. "MORNING RAIL" / "GROUND COFFEE" — dark brown and brick red, original little rail-sun emblem.
+9. "SPOONFIELD" / "TOMATO SOUP" — cream and sage with red tomato drawing; avoid famous soup label layouts.
+10. "KETTLE PATCH" / "BAKED BEANS" — brick red and wheat yellow, bean illustration.
+11. "PANTRY ORBIT" / "MACARONI" — mustard and dark teal, pasta elbow emblem.
+12. "BRAMBLE JAR" / "STRAWBERRY JAM" — cream, moss green and berry red, strawberries.
+Row 3:
+13. "DUSK FIZZ" / "COLA" — deep plum and parchment, original small starburst geometric badge; no familiar soda wordmark.
+14. "ORCHARD LOOP" / "ORANGE DRINK" — orange and navy, sliced orange.
+15. "PINEWELL" / "SPRING WATER" — blue and ivory with tiny pine-and-ripple emblem.
+16. "MILESPARK" / "ENERGY DRINK" — charcoal and amber, original parallel angular rays, no claw mark.
+17. "MEADOW SIP" / "WHOLE MILK" — cream and muted green, modest meadow icon.
+18. "SUNPORCH" / "LEMON TEA" — pale yellow and dusty teal, lemon and tea-leaf drawing.
+Row 4:
+19. "CLEAN COVE" / "DISH SOAP" — teal, ivory and orange, bubble motif.
+20. "SOFT STACK" / "PAPER TOWELS" — cream and dusty blue, folded-paper icon.
+21. "THREADDAY" / "LAUNDRY SOAP" — soft red, cream and navy, cloth-and-suds motif.
+22. "GEARMILE" / "MOTOR OIL" — dark navy and ochre, original simple gear motif.
+23. "CLEAR TURN" / "WASHER FLUID" — sky blue and dark indigo, windshield icon.
+24. "DUSTDOWN" / "ALL-PURPOSE CLEANER" — sage green and cream, small sparkle-and-spray motif.
+
+Maintain distinct newly invented graphic identities, realistic shelf appeal, original illustrations, perfectly flat light, sharp typography and an organized usable texture-sheet layout. Do not recreate the architectural reference panels or render a store. Deliver only the final label atlas.

@@ -1,0 +1,84 @@
+{
+  "title": "Little City — picket fence panel and gate options",
+  "version": 1,
+  "status": "Proposed visual options; no design selected and no 3D model built.",
+  "intended_use": "Human-scale modular neighborhood game assets.",
+  "artwork": "picket-fence-gate-options-v1.png",
+  "image_role": "Appearance reference. Written proposed dimensions resolve any inconsistent proportions in the generated sheet.",
+  "options": [
+    {
+      "id": "A",
+      "name": "Classic pointed",
+      "material": "Lightly worn warm off-white painted wood",
+      "panel_top": "Level pointed pickets",
+      "gate_top": "Level pointed pickets",
+      "character": "Simple general-purpose neighborhood kit",
+      "suggested_starting_option": true
+    },
+    {
+      "id": "B",
+      "name": "Arched cottage",
+      "material": "Lightly worn warm off-white painted wood",
+      "panel_top": "Level pointed pickets",
+      "gate_top": "Convex arched silhouette, tallest at the center",
+      "character": "A more decorative entrance"
+    },
+    {
+      "id": "C",
+      "name": "Scalloped",
+      "material": "Faded light sage painted wood",
+      "panel_top": "Concave silhouette, lowest at the center, with dog-ear picket tips",
+      "gate_top": "Matching concave silhouette",
+      "character": "Cottage garden frontage"
+    },
+    {
+      "id": "D",
+      "name": "Rounded cedar",
+      "material": "Natural cedar with restrained silver weathering",
+      "panel_top": "Level line of rounded picket tips",
+      "gate_top": "Level line of rounded picket tips",
+      "character": "Natural wood alternative"
+    }
+  ],
+  "proposed_dimensions_m": {
+    "fixed_panel_clear_span_between_posts": 2,
+    "post_section": [
+      0.1,
+      0.1
+    ],
+    "straight_panel_post_center_repeat": 2.1,
+    "gate_clear_opening_between_posts": 1,
+    "gate_leaf_width": 0.94,
+    "gate_side_clearance_each": 0.03,
+    "picket_width": 0.09,
+    "picket_thickness": 0.022,
+    "picket_bottom_above_ground": 0.08,
+    "standard_picket_tip_height": 1,
+    "standard_post_height": 1.12,
+    "option_B_gate_center_tip_height": 1.14,
+    "option_B_gate_post_height": 1.22,
+    "option_C_center_tip_height": 0.84,
+    "option_C_end_tip_height": 1
+  },
+  "modular_parts": [
+    "Fixed panel: pickets and two rear rails",
+    "Shared boundary post with cap",
+    "Gate hinge post and latch post",
+    "Separate moving gate leaf with pickets, rails, and rear diagonal brace",
+    "Two dark gate hinges",
+    "Small latch"
+  ],
+  "moving_gate": {
+    "hinge_side_in_concept_front_view": "Left",
+    "pivot": "Place the gate leaf origin on its vertical hinge axis.",
+    "proposed_open_angle_degrees": 95,
+    "wooden_compression_brace": "Runs from the lower hinge side to the upper latch side.",
+    "modeling_note": "Keep the leaf separate from posts and fixed panels; the leaf, its rails, and its brace move together."
+  },
+  "materials": [
+    "Painted or weathered wood",
+    "Dark iron hardware"
+  ],
+  "art_direction": "Grounded proportions; subtle grain, dirt at lower edges, restrained paint wear; readable silhouettes.",
+  "scope_note": "The sheet compares appearance options. Dimensions are modeling proposals for the game, not a real-world construction plan."
+}

@@ -1,0 +1,9 @@
+Generator: built-in image_gen
+Layout reference: C:\Users\kenno\.codex\generated_images\01a19bc4-a58f-7b41-bd76-6a63d0aed00f\exec-df14316c-23b5-4817-a888-19af70864b12.png
+Material reference: C:\Users\kenno\.codex\generated_images\01a19bc4-a58f-7b41-bd76-6a63d0aed00f\exec-e6383828-d189-40b3-8f4c-efad86f17ac4.png
+
+Use case: style-transfer.
+Image 1 is the EXACT LAYOUT to preserve: a square cream masonry texture with TWO block lengths across and FOUR COMPLETE rows.
+Image 2 is MATERIAL APPEARANCE only: weathered red-brown brick and warm pale sandy mortar.
+Make image 1 look like the brick material in image 2. Change the cream painted material into subdued red-brown fired clay with fine pores, restrained soot, tiny chips and small natural brick-to-brick color differences; change mortar to pale warm-gray sand. Keep EVERY mortar line and ALL outer boundaries of image 1 in EXACTLY the same location. Do not add a row, remove a row, crop, zoom, change perspective, reframe or change proportions. Keep the four COMPLETE courses and two brick-length widths in image 1. First and third rows have two full bricks; second and fourth rows have a half brick, one full brick and a half brick. Ignore the row count and all geometry of image 2. Preserve the geometry of image 1 precisely.
+Output a SINGLE square flat red-brown brick base-color texture. Tile-matched edges, neutral even diffuse lighting, no additional shadows, no highlights, no margins or framing, no typography. Subtle fine weathering, not thick embossed craters. Fill the same canvas exactly.

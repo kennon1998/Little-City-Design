@@ -1,0 +1,11 @@
+Generator: built-in image_gen
+Edit source: C:\Users\kenno\.codex\generated_images\01a19bc4-a58f-7b41-bd76-6a63d0aed00f\exec-b7799d33-4c4c-429c-998e-32a94000e3d3.png
+
+Edit the supplied red brick texture. Preserve its realistic weathered red-brown clay, pale sandy mortar, subtle chipped edges and uniform diffuse lighting. Replace its current NINE-row arrangement with exactly SIX COMPLETE ROWS and exactly TWO full brick lengths across the square. A brick plus mortar module has width HALF the canvas and height ONE SIXTH the canvas, so each brick has a 3:1 width-to-height ratio. The six rows from top to bottom must be:
+Row 1: [full brick][full brick]
+Row 2: [half brick][full brick][half brick]
+Row 3: [full brick][full brick]
+Row 4: [half brick][full brick][half brick]
+Row 5: [full brick][full brick]
+Row 6: [half brick][full brick][half brick]
+Stop after row 6. No seventh or ninth row. Six rows occupy exactly 100% of image height with evenly spaced straight horizontal mortar seams. The image starts and ends on the CENTER of a mortar seam. The edge seam is half a normal seam, so tile copies create a normal full seam. Match both left-right and top-bottom edges for a seamless repeat without a visible joint. No additional frame or margins. Full-bleed SQUARE 2D base-color texture, flat perpendicular view. No text, no crop of an incomplete bottom course, no perspective or shadows. Keep the original detailed material appearance and red brick color.

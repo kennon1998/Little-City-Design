@@ -1,0 +1,110 @@
+{
+  "name": "Little City - gas station surface textures",
+  "version": 1,
+  "date": "2026-11-02",
+  "generator": "built-in image_gen",
+  "purpose": "Flat color-texture prototypes for floors, walls, exterior buildings and forecourt surfaces matching the user's reference.",
+  "native_resolution": "1254 x 1254 pixels per PNG; original tool output, not upscaled",
+  "map_set": "Color only. No normal, roughness, metalness, height or ambient-occlusion maps are included.",
+  "tiling_status": "Prompted for two-axis tiling. Selected masonry layouts have complete alternating courses, visually inspected. Pixel-exact seams and repeated in-engine appearance have not been validated; seam cleanup may be needed before large repeated surfaces.",
+  "material_notes": "Use the images as sRGB base-color inputs. Paint remains a painted surface; gray chips in the red texture do not make the entire material metallic. Add material depth and wear separately during material authoring.",
+  "assets": [
+    {
+      "id": "01_floor_beige_tile",
+      "name": "Worn beige shop floor tile",
+      "file": "01_floor_beige_tile_basecolor.png",
+      "type": "base_color",
+      "color_space": "sRGB",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3061602,
+      "sha256": "e86805167039a92ca2225ecdb1577db83f2e40eb007285b286fa172dee33cdbe",
+      "suggested_repeat_size_m": [
+        1.2,
+        1.2
+      ],
+      "scale_note": "Suggested UV scale is an art-direction starting point, not a recovered real-world measurement."
+    },
+    {
+      "id": "02_wall_cream_painted_block",
+      "name": "Cream painted concrete-block wall",
+      "file": "02_wall_cream_painted_block_basecolor.png",
+      "type": "base_color",
+      "color_space": "sRGB",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3725689,
+      "sha256": "6033c4344d889e23750fdfc5e8cf879a10c8e75e0016cf02be8f7cc4a5d7919c",
+      "suggested_repeat_size_m": [
+        0.8,
+        0.8
+      ],
+      "scale_note": "Suggested UV scale is an art-direction starting point, not a recovered real-world measurement."
+    },
+    {
+      "id": "03_exterior_weathered_brick",
+      "name": "Weathered red-brown exterior brick",
+      "file": "03_exterior_weathered_brick_basecolor.png",
+      "type": "base_color",
+      "color_space": "sRGB",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3880739,
+      "sha256": "c470c279c989f31f586d9e9f4b0acac3da17edff6f9c0356618fe476749cb2c0",
+      "suggested_repeat_size_m": [
+        0.48,
+        0.32
+      ],
+      "scale_note": "The image contains two brick lengths across and four courses high. Map the square image over 0.48 m wide by 0.32 m high for approximately 240 x 80 mm brick-and-mortar modules."
+    },
+    {
+      "id": "04_exterior_aged_concrete",
+      "name": "Aged concrete sidewalk and foundation",
+      "file": "04_exterior_aged_concrete_basecolor.png",
+      "type": "base_color",
+      "color_space": "sRGB",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 4180738,
+      "sha256": "9982af4775aac302ee5c6a5a808d07397ad4235048691bebe107527e8ad26995",
+      "suggested_repeat_size_m": [
+        2,
+        2
+      ],
+      "scale_note": "Suggested UV scale is an art-direction starting point, not a recovered real-world measurement."
+    },
+    {
+      "id": "05_exterior_worn_asphalt",
+      "name": "Worn asphalt forecourt",
+      "file": "05_exterior_worn_asphalt_basecolor.png",
+      "type": "base_color",
+      "color_space": "sRGB",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 4614901,
+      "sha256": "ca06a3da6ec95d2391143df27a2950191b3568785969ada36c47bbf0e6cd987a",
+      "suggested_repeat_size_m": [
+        2,
+        2
+      ],
+      "scale_note": "Suggested UV scale is an art-direction starting point, not a recovered real-world measurement."
+    },
+    {
+      "id": "06_exterior_faded_red_metal",
+      "name": "Faded red painted metal siding and fascia",
+      "file": "06_exterior_faded_red_metal_basecolor.png",
+      "type": "base_color",
+      "color_space": "sRGB",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2816050,
+      "sha256": "aa3434e57c5715a6c655d75c5a57ef33c33d38783f58ff584efdba8163b1b6e9",
+      "suggested_repeat_size_m": [
+        1.2,
+        1.2
+      ],
+      "scale_note": "Suggested UV scale is an art-direction starting point, not a recovered real-world measurement."
+    }
+  ],
+  "prompts": "final-prompts.json"
+}

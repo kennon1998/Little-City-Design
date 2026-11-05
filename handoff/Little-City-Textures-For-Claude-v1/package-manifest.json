@@ -1,0 +1,132 @@
+{
+  "name": "Little City textures and product labels for Claude",
+  "version": 1,
+  "date": "2026-11-02",
+  "start_here": "START_HERE_CLAUDE.md",
+  "copyable_prompt": "COPY_TO_CLAUDE.txt",
+  "counts": {
+    "surface_color_images": 6,
+    "product_label_sheets": 1,
+    "product_label_designs": 24,
+    "reference_images": 3
+  },
+  "status": "Generated surface-color prototypes and fictional packaging artwork. Not full PBR texture sets. No Poly Haven files included.",
+  "provenance": "Surface and label artwork generated with built-in image_gen in the Little City chat; visual references supplied in the project. Original image bytes preserved.",
+  "original_resolution": {
+    "surface_pngs": [
+      1254,
+      1254
+    ],
+    "label_sheet": [
+      1536,
+      1024
+    ]
+  },
+  "content_files_excluding_this_manifest": [
+    {
+      "path": "COPY_TO_CLAUDE.txt",
+      "bytes": 769,
+      "sha256": "c595ab01f0dd58ee9da896fdedcfc68e3753473b29ced15829036527c784cbc4"
+    },
+    {
+      "path": "labels/generation-prompt-v1.txt",
+      "bytes": 4815,
+      "sha256": "e60004fdef2ae10217bba4131489bfc72b6f41f974d76330ee14db03e1a2473b"
+    },
+    {
+      "path": "labels/label-index.json",
+      "bytes": 4692,
+      "sha256": "e21e65ed69a209b57d79edd0edf4aee4c947cb0851d81a7a46ab7452ac6b664b"
+    },
+    {
+      "path": "labels/little-city-fictional-product-labels-v1.png",
+      "bytes": 3003218,
+      "sha256": "45472c998a4133286b95c0c96db9e71852395309526634d752f88b5433f03785",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "POLY_HAVEN_COMPARISON.md",
+      "bytes": 2600,
+      "sha256": "8d1ee486e0df222bfa155f534dae058db05a38a08f25db5390acf2b756838f00"
+    },
+    {
+      "path": "references/gas-station-exterior.png",
+      "bytes": 2288468,
+      "sha256": "2dab2e53b9f4c96e2d84af91696ea41898d7d79a190683220c509f679b0d41ad",
+      "width": 1983,
+      "height": 793
+    },
+    {
+      "path": "references/gas-station-interior.png",
+      "bytes": 2851614,
+      "sha256": "a06efa775516c1955298b2ba1c82fc12f648b1b60c747bc1de4095d7bfcd37ed",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "references/gas-station-site.png",
+      "bytes": 3512924,
+      "sha256": "f9265cca6c5724e42c84717074fa3fa6dc7894817c50db95a4576e4f22fbcdde",
+      "width": 1983,
+      "height": 793
+    },
+    {
+      "path": "START_HERE_CLAUDE.md",
+      "bytes": 7152,
+      "sha256": "00c2fcc4ec1a81701674825221fdea889dea4a5a488a2f040ce09e139c1c89fa"
+    },
+    {
+      "path": "textures/01_floor_beige_tile_basecolor.png",
+      "bytes": 3061602,
+      "sha256": "e86805167039a92ca2225ecdb1577db83f2e40eb007285b286fa172dee33cdbe",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "textures/02_wall_cream_painted_block_basecolor.png",
+      "bytes": 3725689,
+      "sha256": "6033c4344d889e23750fdfc5e8cf879a10c8e75e0016cf02be8f7cc4a5d7919c",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "textures/03_exterior_weathered_brick_basecolor.png",
+      "bytes": 3880739,
+      "sha256": "c470c279c989f31f586d9e9f4b0acac3da17edff6f9c0356618fe476749cb2c0",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "textures/04_exterior_aged_concrete_basecolor.png",
+      "bytes": 4180738,
+      "sha256": "9982af4775aac302ee5c6a5a808d07397ad4235048691bebe107527e8ad26995",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "textures/05_exterior_worn_asphalt_basecolor.png",
+      "bytes": 4614901,
+      "sha256": "ca06a3da6ec95d2391143df27a2950191b3568785969ada36c47bbf0e6cd987a",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "textures/06_exterior_faded_red_metal_basecolor.png",
+      "bytes": 2816050,
+      "sha256": "aa3434e57c5715a6c655d75c5a57ef33c33d38783f58ff584efdba8163b1b6e9",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "textures/asset-manifest.json",
+      "bytes": 4432,
+      "sha256": "53dbe9a5a4b220adabb670a044b505b7c8024f2adebf9711706151df9e403d8c"
+    },
+    {
+      "path": "textures/final-prompts.json",
+      "bytes": 18180,
+      "sha256": "49f064d3694c1de45d3c7678df10a6f103b29249d00f8d1318b93b6261caab6e"
+    }
+  ]
+}

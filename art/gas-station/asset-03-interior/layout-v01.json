@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "asset_id": "LC_GS_INT",
+  "status": "Proposed modeling dimensions; not measurements from the reference images",
+  "units": "meters",
+  "coordinate_system": {
+    "origin": "Outer southwest/front-left floor corner",
+    "x": "+east/right",
+    "y": "+north/back",
+    "z": "+up",
+    "front_wall": "south at y=0",
+    "bounds_definition": "min_corner_m plus size_m are world-axis-aligned bounding boxes, not local object axes"
+  },
+  "envelope": {
+    "outer_size_xy_m": [
+      14,
+      10
+    ],
+    "wall_thickness_m": 0.2,
+    "floor_top_z_m": 0,
+    "floor_slab_thickness_m": 0.15,
+    "clear_ceiling_z_m": 3,
+    "stockroom_partition_y_m": [
+      7.6,
+      7.8
+    ],
+    "stockroom_clear_bounds_xy_m": [
+      [
+        0.2,
+        7.8
+      ],
+      [
+        13.8,
+        9.8
+      ]
+    ],
+    "roof_and_parapet": "Existing exterior model governs; not part of this interior assignment"
+  },
+  "openings": [
+    {
+      "id": "DOOR_ENTRY",
+      "wall": "south",
+      "center_bottom_m": [
+        7,
+        0,
+        0
+      ],
+      "width_m": 1.8,
+      "height_m": 2.3,
+      "leaves": 2,
+      "leaf_width_m": 0.9,
+      "hinge_bottoms_m": [
+        [
+          6.1,
+          0,
+          0
+        ],
+        [
+          7.9,
+          0,
+          0
+        ]
+      ],
+      "swing": "outward toward negative Y; allow clearance outside the shell"
+    },
+    {
+      "id": "DOOR_STOCKROOM",
+      "wall": "rear_partition",
+      "center_bottom_m": [
+        12.35,
+        7.7,
+        0
+      ],
+      "width_m": 1.1,
+      "height_m": 2.2,
+      "leaves": 1,
+      "hinge_bottoms_m": [
+        [
+          12.9,
+          7.8,
+          0
+        ]
+      ],
+      "swing": "into stockroom toward positive Y; leave the door arc clear"
+    },
+    {
+      "id": "DOOR_REAR_SERVICE",
+      "wall": "north",
+      "center_bottom_m": [
+        12.35,
+        10,
+        0
+      ],
+      "width_m": 1.1,
+      "height_m": 2.2,
+      "leaves": 1,
+      "hinge_bottoms_m": [
+        [
+          12.9,
+          10,
+          0
+        ]
+      ],
+      "swing": "outward toward positive Y"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "CHECKOUT",
+      "min_corner_m": [
+        2.1,
+        2,
+        0
+      ],
+      "size_m": [
+        0.8,
+        2.8,
+        1
+      ],
+      "customer_face": "+X",
+      "note": "Long axis front-to-back; employee stands to west, customer to east"
+    },
+    {
+      "id": "TICKET_DISPLAY",
+      "min_corner_m": [
+        2.4,
+        2.1,
+        1
+      ],
+      "size_m": [
+        0.35,
+        0.85,
+        0.6
+      ],
+      "display_face": "+X",
+      "support": "CHECKOUT"
+    },
+    {
+      "id": "REGISTER",
+      "min_corner_m": [
+        2.35,
+        3.7,
+        1
+      ],
+      "size_m": [
+        0.45,
+        0.5,
+        0.4
+      ],
+      "support": "CHECKOUT"
+    },
+    {
+      "id": "SHELF_ISLAND_A",
+      "min_corner_m": [
+        4.3,
+        2.8,
+        0
+      ],
+      "size_m": [
+        1,
+        3.1,
+        1.4
+      ],
+      "module_length_m": 1.55,
+      "module_count": 2
+    },
+    {
+      "id": "SHELF_ISLAND_B",
+      "min_corner_m": [
+        8.5,
+        2.8,
+        0
+      ],
+      "size_m": [
+        1,
+        3.1,
+        1.4
+      ],
+      "instance_of": "SHELF_ISLAND_A"
+    },
+    {
+      "id": "COOLER_BANK",
+      "min_corner_m": [
+        12.9,
+        1.7,
+        0
+      ],
+      "size_m": [
+        0.8,
+        4.5,
+        2.1
+      ],
+      "door_face": "-X",
+      "door_count": 5,
+      "bay_pitch_m": 0.9,
+      "note": "Door pivots vertical; individual door widths account for frame widths"
+    },
+    {
+      "id": "SCRATCH_LEDGE",
+      "min_corner_m": [
+        9.6,
+        0.3,
+        0
+      ],
+      "size_m": [
+        1.8,
+        0.45,
+        0.95
+      ],
+      "customer_face": "+Y"
+    },
+    {
+      "id": "JOB_BOARD",
+      "min_corner_m": [
+        8.6,
+        0.9,
+        0
+      ],
+      "size_m": [
+        0.8,
+        0.15,
+        1.8
+      ],
+      "display_face": "+Y",
+      "note": "Freestanding frame; board face from z=1.05 to 1.8 m"
+    },
+    {
+      "id": "STOCK_RACK_A",
+      "min_corner_m": [
+        0.8,
+        8.9,
+        0
+      ],
+      "size_m": [
+        3,
+        0.65,
+        2.1
+      ],
+      "shelf_face": "-Y"
+    },
+    {
+      "id": "STOCK_RACK_B",
+      "min_corner_m": [
+        4.5,
+        8.9,
+        0
+      ],
+      "size_m": [
+        3,
+        0.65,
+        2.1
+      ],
+      "instance_of": "STOCK_RACK_A"
+    },
+    {
+      "id": "UTILITY_SINK",
+      "min_corner_m": [
+        8.6,
+        9,
+        0
+      ],
+      "size_m": [
+        0.9,
+        0.6,
+        0.9
+      ],
+      "front_face": "-Y"
+    }
+  ],
+  "clearance_zones": [
+    {
+      "id": "ENTRY_CLEAR",
+      "min_corner_m": [
+        5.4,
+        0.2,
+        0
+      ],
+      "size_m": [
+        3.2,
+        2.6,
+        2.4
+      ]
+    },
+    {
+      "id": "CENTER_AISLE",
+      "min_corner_m": [
+        5.5,
+        2.8,
+        0
+      ],
+      "size_m": [
+        2.8,
+        4.8,
+        2.4
+      ]
+    },
+    {
+      "id": "REAR_CROSS_AISLE",
+      "min_corner_m": [
+        0.2,
+        6.25,
+        0
+      ],
+      "size_m": [
+        13.6,
+        1.35,
+        2.4
+      ]
+    },
+    {
+      "id": "CHECKOUT_CUSTOMER",
+      "min_corner_m": [
+        2.9,
+        2,
+        0
+      ],
+      "size_m": [
+        1.4,
+        3,
+        2.4
+      ]
+    },
+    {
+      "id": "CHECKOUT_STAFF",
+      "min_corner_m": [
+        0.85,
+        1.8,
+        0
+      ],
+      "size_m": [
+        1.25,
+        3.2,
+        2.4
+      ]
+    },
+    {
+      "id": "STOCKROOM_SERVICE_PATH",
+      "min_corner_m": [
+        10.5,
+        7.8,
+        0
+      ],
+      "size_m": [
+        3.1,
+        2,
+        2.4
+      ]
+    }
+  ],
+  "ceiling_lights": {
+    "fixture_size_m": [
+      1.2,
+      0.3,
+      0.08
+    ],
+    "center_positions_m": [
+      [
+        4.8,
+        2,
+        2.96
+      ],
+      [
+        9,
+        2,
+        2.96
+      ],
+      [
+        4.8,
+        5.6,
+        2.96
+      ],
+      [
+        9,
+        5.6,
+        2.96
+      ],
+      [
+        7,
+        8.8,
+        2.96
+      ]
+    ]
+  },
+  "review_cameras": [
+    {
+      "id": "ENTRY_VIEW",
+      "position_m": [
+        7,
+        0.5,
+        1.65
+      ],
+      "target_m": [
+        7,
+        6.7,
+        1.35
+      ]
+    },
+    {
+      "id": "CHECKOUT_VIEW",
+      "position_m": [
+        4,
+        1.1,
+        1.65
+      ],
+      "target_m": [
+        2.5,
+        3.1,
+        1.1
+      ]
+    },
+    {
+      "id": "LAYOUT_TOP",
+      "position_m": [
+        7,
+        5,
+        20
+      ],
+      "target_m": [
+        7,
+        5,
+        0
+      ],
+      "projection": "orthographic; north/+Y at image top",
+      "hide": [
+        "CEILING"
+      ]
+    },
+    {
+      "id": "CUTAWAY",
+      "position_m": [
+        19,
+        -16,
+        16
+      ],
+      "target_m": [
+        7,
+        5,
+        0.8
+      ],
+      "hide": [
+        "CEILING"
+      ],
+      "note": "Use a review-only wall visibility treatment if needed; preserve full model"
+    }
+  ],
+  "modeling_notes": [
+    "All dimensional values are proposals. Fit an existing approved exterior model first if one is supplied.",
+    "Maintain clearance zones free of static fixtures and clutter. Door swings must also be reviewed.",
+    "Generated image panels can change apparent scale, counter shape, and decorative placements. This layout governs construction.",
+    "Floor/wall wear is material detail; keep silhouettes and interactable components in geometry.",
+    "Keep missing concept details such as the reveal ledge and job board in the model per this layout.",
+    "No game engine, final triangle budget, texture budget, or final rendering target is selected."
+  ]
+}

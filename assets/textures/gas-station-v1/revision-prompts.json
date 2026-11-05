@@ -1,0 +1,16 @@
+{
+  "generator": "built-in image_gen",
+  "reason": "Correct cropped masonry courses and simplify repeat grids.",
+  "revisions": [
+    {
+      "id": "02_wall_cream_painted_block",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cream painted concrete-block texture. Keep the same warm ivory paint, fine pitted texture, gentle chips, evenly distributed wear and flat even lighting. Correct ONLY the masonry grid and repeat boundaries. Reconstruct this as a SQUARE, seamless 2D base-color texture containing EXACTLY FOUR COMPLETE HORIZONTAL COURSES and TWO FULL BLOCK LENGTHS across. This simpler 2 by 4 running-bond repeat is critical. There must be horizontal mortar seam centerlines at precisely y=0%,25%,50%,75%,100%; four equal-height complete rows between them, no partial row at the bottom. In the first and third rows, vertical seams occur at x=0%,50%,100%. In the second and fourth rows, vertical seams occur at x=25%,75%, so the left and right half-blocks join across a repeat. All blocks have a 2:1 width-to-height ratio. The outer image edges must align with exactly half the ordinary mortar seam width, not an added frame; adjoining copies form a normal mortar seam. Match both opposing edges in color, fine texture and joint alignment for seamless repeat. Ignore the source image's current incorrect cropped courses. No border, text, scale, lighting gradient, perspective, scenery or shadows. Output one full-bleed SQUARE texture, ideally 2048 by 2048, with the newly exact layout and otherwise the original material appearance.",
+      "source": "C:\\Users\\kenno\\.codex\\generated_images\\01a19bc4-a58f-7b41-bd76-6a63d0aed00f\\exec-583e3e11-4b90-4323-92ab-8d591e290d1e.png"
+    },
+    {
+      "id": "03_exterior_weathered_brick",
+      "prompt": "Use case: precise-object-edit. Edit the supplied weathered red-brown brick texture. Preserve the original colors, sandy pale mortar, small chips and fired-clay pores, flat diffuse lighting and restrained weathering. Correct ONLY the running-bond layout to make a complete seamless texture repeat. Output one SQUARE full-bleed base-color map with EXACTLY EIGHT COMPLETE HORIZONTAL BRICK COURSES and THREE FULL BRICK LENGTHS across. Horizontal mortar seam centerlines are exactly at y=0%,12.5%,25%,37.5%,50%,62.5%,75%,87.5%,100%. These define eight complete equal-height rows, no truncated final row. On odd rows, vertical seams occur at x=0%,33.333%,66.667%,100%. On even rows, offset those vertical seams by half one brick: x=16.667%,50%,83.333%; the half bricks at left and right combine into one brick across a repeat. Opposite edges must match in color and texture. Top and bottom edges are centered on the horizontal mortar so adjacent copies create one normal seam, not a doubled line. No external border, no broad blank area, no 3D thickness, no baked lighting, no text and no scene. Keep the same appealing worn-clay appearance. Rebuild the exact complete grid described rather than repeating the source's cropped final row. Ideally 2048 by 2048 pixels.",
+      "source": "C:\\Users\\kenno\\.codex\\generated_images\\01a19bc4-a58f-7b41-bd76-6a63d0aed00f\\exec-e6383828-d189-40b3-8f4c-efad86f17ac4.png"
+    }
+  ]
+}

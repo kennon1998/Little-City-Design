@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "date": "2026-11-02",
+  "ticket_count": 4,
+  "generated_art_count": 8,
+  "generator": "built-in image_gen",
+  "status": "Concept art and system design; engine materials and gameplay not implemented",
+  "amounts": "Fictional earned game currency",
+  "latest_direction": "Use symbols for results and redundant labels; retain short rules and numeric amounts",
+  "balance_validation": "Passed via verify-balance.mjs",
+  "images": [
+    {
+      "file": "01-double-oops-concept.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 3389579,
+      "sha256": "3ecea545c594aa4cc931247cbc91e7bd1b39080361ae16e23e2251827c932f31",
+      "role": "initial intact concept"
+    },
+    {
+      "file": "01-double-oops-revealed-example.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 2686555,
+      "sha256": "c7ed9594e0c9a346a9cfc3e21f593de2d8caa915dfc8534014313ce76eeadbea",
+      "role": "latest symbol-led revealed concept"
+    },
+    {
+      "file": "02-gold-teeth-concept.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 3475381,
+      "sha256": "8ec041a710b344dee9dc908b93c83f73889e05d49e130b4ae0103f827355ee3b",
+      "role": "initial intact concept"
+    },
+    {
+      "file": "02-gold-teeth-revealed-example.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 2843074,
+      "sha256": "b1b43f83f3e8475744722927295fb602707601a349da78c10ddc8d91367d3f13",
+      "role": "latest symbol-led revealed concept"
+    },
+    {
+      "file": "03-big-maybe-concept.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 3377220,
+      "sha256": "a42f84968d74f04283362ce169ae69be19743920972a36ccf91893c4ea80c7a7",
+      "role": "initial intact concept"
+    },
+    {
+      "file": "03-big-maybe-revealed-example.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 2385897,
+      "sha256": "d059e520398d1656793a55ec5d005be51032b9f2e306dbc5455812cb23318f50",
+      "role": "latest symbol-led revealed concept"
+    },
+    {
+      "file": "04-luck-ish-concept.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 3463557,
+      "sha256": "6a60abca29dcfb70b24125385edcbae61238649e48f4f30f2dde81ab9d57b14e",
+      "role": "initial intact concept"
+    },
+    {
+      "file": "04-luck-ish-revealed-example.png",
+      "width_px": 1024,
+      "height_px": 1536,
+      "bytes": 2859979,
+      "sha256": "0a983ffcd56915e051db077afe2d7a44f4c184ded46e30735e70a5aefac5ac46",
+      "role": "latest symbol-led revealed concept"
+    },
+    {
+      "file": "counter-reference-user.png",
+      "width_px": 1774,
+      "height_px": 887,
+      "bytes": 1978389,
+      "sha256": "54ab7cadd369d10ba071b8e26233baf9040facfa1a4ba6e8f890f895ddf5d528",
+      "role": "unchanged user reference"
+    }
+  ]
+}

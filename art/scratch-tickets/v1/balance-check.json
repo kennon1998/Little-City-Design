@@ -1,0 +1,273 @@
+{
+  "kind": "design-validation-and-illustrative-simulation",
+  "balance_version": "scratch-v1-proposal",
+  "assumptions": "Fixed ticket and perk for each run. Start with five stakes: $5/$10/$25/$50. Stop at 20 tickets or inability to afford the next. No recovery jobs, unlock process, upgrade purchase costs, time, co-op or saved reserves. Perks are present from the start for comparison; this is not a campaign simulation. RNG is for reproducible analysis only.",
+  "tickets": [
+    {
+      "id": "double_oops",
+      "name": "Double Oops",
+      "price_dollars": 1,
+      "expected_base_payout_dollars": 0.94,
+      "base_return_percent": 94,
+      "positive_base_payout_percent": 50,
+      "profitable_base_payout_percent": 20,
+      "expected_net_regular_10_dollars": 0.04,
+      "expected_net_club_15_dollars": 0.09,
+      "feasible_template_counts": {
+        "0": 1,
+        "100": 2,
+        "200": 3,
+        "500": 4,
+        "2000": 3
+      },
+      "scenarios": [
+        {
+          "rebate_basis_points": 0,
+          "seed": 19890117,
+          "trials": 20000,
+          "starting_cash_dollars": 5,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 52.135,
+          "percent_unable_to_buy_another_at_stop": 53.97,
+          "mean_tickets_completed": 15.2135,
+          "ending_cash_dollars": {
+            "p10": 0,
+            "median": 0,
+            "p90": 13
+          }
+        },
+        {
+          "rebate_basis_points": 1000,
+          "seed": 20261102,
+          "trials": 20000,
+          "starting_cash_dollars": 5,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 45.32,
+          "percent_unable_to_buy_another_at_stop": 45.32,
+          "mean_tickets_completed": 15.7921,
+          "ending_cash_dollars": {
+            "p10": 0.4,
+            "median": 2,
+            "p90": 15
+          }
+        },
+        {
+          "rebate_basis_points": 1500,
+          "seed": 27011995,
+          "trials": 20000,
+          "starting_cash_dollars": 5,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 36.61,
+          "percent_unable_to_buy_another_at_stop": 36.61,
+          "mean_tickets_completed": 16.732,
+          "ending_cash_dollars": {
+            "p10": 0.5,
+            "median": 4,
+            "p90": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "gold_teeth",
+      "name": "Gold Teeth",
+      "price_dollars": 2,
+      "expected_base_payout_dollars": 1.885,
+      "base_return_percent": 94.25,
+      "positive_base_payout_percent": 43.25,
+      "profitable_base_payout_percent": 20.25,
+      "expected_net_regular_10_dollars": 0.085,
+      "expected_net_club_15_dollars": 0.185,
+      "feasible_template_counts": {
+        "0": 3,
+        "200": 1,
+        "400": 1,
+        "800": 1,
+        "2000": 1,
+        "5000": 1,
+        "10000": 1
+      },
+      "scenarios": [
+        {
+          "rebate_basis_points": 0,
+          "seed": 19890117,
+          "trials": 20000,
+          "starting_cash_dollars": 10,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 58.815,
+          "percent_unable_to_buy_another_at_stop": 60.27,
+          "mean_tickets_completed": 14.15025,
+          "ending_cash_dollars": {
+            "p10": 0,
+            "median": 0,
+            "p90": 26
+          }
+        },
+        {
+          "rebate_basis_points": 1000,
+          "seed": 20261102,
+          "trials": 20000,
+          "starting_cash_dollars": 10,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 53.254999999999995,
+          "percent_unable_to_buy_another_at_stop": 53.254999999999995,
+          "mean_tickets_completed": 14.7583,
+          "ending_cash_dollars": {
+            "p10": 0.8,
+            "median": 1.8,
+            "p90": 30
+          }
+        },
+        {
+          "rebate_basis_points": 1500,
+          "seed": 27011995,
+          "trials": 20000,
+          "starting_cash_dollars": 10,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 45.475,
+          "percent_unable_to_buy_another_at_stop": 45.475,
+          "mean_tickets_completed": 15.62705,
+          "ending_cash_dollars": {
+            "p10": 0.8,
+            "median": 4,
+            "p90": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "big_maybe",
+      "name": "Big Maybe",
+      "price_dollars": 5,
+      "expected_base_payout_dollars": 4.575,
+      "base_return_percent": 91.5,
+      "positive_base_payout_percent": 35,
+      "profitable_base_payout_percent": 13,
+      "expected_net_regular_10_dollars": 0.075,
+      "expected_net_club_15_dollars": 0.325,
+      "feasible_template_counts": {
+        "0": 1,
+        "500": 1,
+        "1000": 1,
+        "2500": 1,
+        "10000": 1,
+        "25000": 1
+      },
+      "scenarios": [
+        {
+          "rebate_basis_points": 0,
+          "seed": 19890117,
+          "trials": 20000,
+          "starting_cash_dollars": 25,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 76.21,
+          "percent_unable_to_buy_another_at_stop": 77.22,
+          "mean_tickets_completed": 11.49755,
+          "ending_cash_dollars": {
+            "p10": 0,
+            "median": 0,
+            "p90": 80
+          }
+        },
+        {
+          "rebate_basis_points": 1000,
+          "seed": 20261102,
+          "trials": 20000,
+          "starting_cash_dollars": 25,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 73.61,
+          "percent_unable_to_buy_another_at_stop": 73.61,
+          "mean_tickets_completed": 11.8878,
+          "ending_cash_dollars": {
+            "p10": 2,
+            "median": 3.5,
+            "p90": 90
+          }
+        },
+        {
+          "rebate_basis_points": 1500,
+          "seed": 27011995,
+          "trials": 20000,
+          "starting_cash_dollars": 25,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 68.30000000000001,
+          "percent_unable_to_buy_another_at_stop": 68.30000000000001,
+          "mean_tickets_completed": 12.8089,
+          "ending_cash_dollars": {
+            "p10": 1.75,
+            "median": 4,
+            "p90": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "luck_ish",
+      "name": "Luck-ish",
+      "price_dollars": 10,
+      "expected_base_payout_dollars": 9.35,
+      "base_return_percent": 93.5,
+      "positive_base_payout_percent": 25.9,
+      "profitable_base_payout_percent": 13.9,
+      "expected_net_regular_10_dollars": 0.35,
+      "expected_net_club_15_dollars": 0.85,
+      "feasible_template_counts": {
+        "0": 3,
+        "1000": 8,
+        "2000": 10,
+        "5000": 15,
+        "10000": 17,
+        "25000": 21,
+        "100000": 13
+      },
+      "scenarios": [
+        {
+          "rebate_basis_points": 0,
+          "seed": 19890117,
+          "trials": 20000,
+          "starting_cash_dollars": 50,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 78.235,
+          "percent_unable_to_buy_another_at_stop": 79.215,
+          "mean_tickets_completed": 10.63225,
+          "ending_cash_dollars": {
+            "p10": 0,
+            "median": 0,
+            "p90": 130
+          }
+        },
+        {
+          "rebate_basis_points": 1000,
+          "seed": 20261102,
+          "trials": 20000,
+          "starting_cash_dollars": 50,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 76.115,
+          "percent_unable_to_buy_another_at_stop": 76.115,
+          "mean_tickets_completed": 10.8894,
+          "ending_cash_dollars": {
+            "p10": 4,
+            "median": 7,
+            "p90": 150
+          }
+        },
+        {
+          "rebate_basis_points": 1500,
+          "seed": 27011995,
+          "trials": 20000,
+          "starting_cash_dollars": 50,
+          "target_ticket_count": 20,
+          "percent_unable_to_complete_target": 71.8,
+          "percent_unable_to_buy_another_at_stop": 71.8,
+          "mean_tickets_completed": 11.67375,
+          "ending_cash_dollars": {
+            "p10": 2.5,
+            "median": 7.5,
+            "p90": 180
+          }
+        }
+      ]
+    }
+  ],
+  "status": "PASS: weights, maxima, rule examples and payout-template reachability"
+}
